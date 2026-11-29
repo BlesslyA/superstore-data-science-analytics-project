@@ -85,7 +85,9 @@ Random Forest unggul jauh atas Linear Regression, menandakan hubungan antara dis
 
 ## Teknologi
 
-Google Sheets (formula dan `QUERY`), Looker Studio, dan Orange Data Mining.
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![Orange Data Mining](https://img.shields.io/badge/%F0%9F%8D%8A%20Orange%20Data%20Mining-FF8C00?style=for-the-badge)
 
 ## Penulis
 
